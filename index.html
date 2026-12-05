@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex,nofollow" name="robots"/>
+<meta content="A machine learning and AI engineering portfolio draft." name="description"/>
+<title>Polina — Machine Learning &amp; AI Engineering</title>
+<style>
+    :root{
+      --bg:#f8f5ee;
+      --paper:#fffdf8;
+      --ink:#252d27;
+      --muted:#62695f;
+      --accent:#9e4935;
+      --line:#ded9cc;
+      --green:#374b3b;
+      --soft:#ece8dd;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    body.dark{--bg:#202721;--paper:#29332b;--ink:#f3efe6;--muted:#bec5b8;--accent:#efa68e;--line:#465247;--green:#d2dfc9;--soft:#354238}
+    a{color:inherit}
+    button{font:inherit;cursor:pointer}
+    a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    header{position:sticky;top:0;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+    .nav{max-width:1160px;margin:auto;padding:14px 28px;display:flex;align-items:center;gap:22px;justify-content:space-between}
+    .brand{font-family:Georgia,serif;font-size:23px;text-decoration:none;font-weight:bold}
+    .navlinks{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+    .navlinks a{font-size:13px;text-decoration:none;color:var(--muted)}
+    .navlinks a:hover{color:var(--accent)}
+    .theme{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:50%;width:38px;height:38px}
+    .wrap{max-width:1160px;margin:auto;padding:0 28px}
+    .hero{padding:78px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:65px;align-items:center}
+    .eyebrow,.num{font-size:12px;letter-spacing:1.8px;font-weight:650;text-transform:uppercase;color:var(--accent)}
+    h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.1;margin:15px 0 22px}
+    h1{font-size:clamp(44px,6.4vw,86px);letter-spacing:-3px}
+    h1 em{font-weight:400;color:var(--accent)}
+    h2{font-size:clamp(32px,4vw,52px);letter-spacing:-1.3px}
+    h3{line-height:1.35;margin:10px 0;font-size:21px}
+    p{margin:0 0 14px}
+    .lead{font-size:19px;color:var(--muted);max-width:660px}
+
+
+
+    .caption{font-size:12px;color:var(--muted);margin-top:10px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0}
+    .tags span{border:1px solid var(--line);padding:4px 11px;border-radius:20px;font-size:12px;background:var(--paper)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;text-decoration:none;border:1px solid var(--accent);padding:11px 20px;border-radius:5px;font-weight:600;font-size:14px;color:var(--accent);background:none}
+    .primary{background:var(--accent);color:var(--bg)}
+    section{padding:64px 0;border-top:1px solid var(--line)}
+    .section-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:26px}
+    .section-head p{color:var(--muted)}
+    .about{display:grid;grid-template-columns:1.4fr .7fr;gap:45px}
+    .aside{padding:24px;background:var(--soft);border-radius:9px}
+    .aside dt{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+    .aside dd{margin:0 0 14px;font-weight:600}
+    .skills,.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .skills{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .skill,.project{background:var(--paper);border:1px solid var(--line);padding:24px;border-radius:10px}
+    .skill p,.project p{color:var(--muted);font-size:14px}
+    .skill h3{font-size:17px}
+    .project-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .status{border:1px solid var(--line);font-size:11px;border-radius:20px;padding:3px 9px;color:var(--muted)}
+    .diagram{background:var(--soft);border-left:3px solid var(--accent);padding:15px;font-size:13px;margin:17px 0;line-height:1.8}
+    .project .stack{font-size:12px;font-weight:600;color:var(--green)}
+    details{border-top:1px solid var(--line);padding-top:12px}
+    summary{cursor:pointer;font-size:14px;color:var(--accent)}
+    details p{padding-top:10px}
+    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+    .entry{border-left:2px solid var(--line);padding:0 0 22px 22px;position:relative}
+    .entry:before{content:'';position:absolute;left:-6px;top:6px;background:var(--accent);border-radius:50%;width:10px;height:10px}
+    .entry p{color:var(--muted)}
+    .gallery{columns:3 280px;column-gap:20px}
+    .gallery figure{break-inside:avoid;margin:0 0 20px;background:transparent}
+    .photo{border:0;padding:0;background:none;width:100%;display:block;overflow:hidden;border-radius:10px}
+    .photo img{display:block;width:100%;height:auto;border-radius:10px;transition:transform .35s;box-shadow:0 10px 28px rgba(0,0,0,.06)}
+    .photo:hover img{transform:scale(1.015)}
+    figcaption{font-size:13px;margin-top:8px;color:var(--muted)}
+    .gallery-note{color:var(--muted);font-size:14px;margin-top:-8px;margin-bottom:22px}
+    footer{border-top:1px solid var(--line);padding:30px 0;font-size:12px;color:var(--muted)}
+    .draft{font-size:12px;padding:8px 20px;background:var(--soft);text-align:center;color:var(--muted)}
+    dialog{border:none;background:var(--paper);color:var(--ink);max-width:92vw;max-height:92vh;padding:14px;border-radius:10px}
+    dialog::backdrop{background:#000c}
+    dialog img{max-width:85vw;max-height:75vh;display:block;margin:auto;object-fit:contain}
+    .close{display:block;margin-left:auto;border:0;background:none;color:var(--ink);font-size:26px}
+    .contact{background:var(--soft);padding:32px;border-radius:10px}
+    .contact p{max-width:650px}
+    .mobile{display:none}
+    @media(max-width:850px){
+      .hero{gap:30px;padding:45px 0}
+
+      .skills{grid-template-columns:repeat(2,1fr)}
+      .navlinks{gap:12px}
+      .navlinks a{font-size:12px}
+      .gallery{columns:2 220px}
+    }
+    @media(max-width:600px){
+      .nav{padding:12px 18px;gap:10px}
+      .mobile{display:block;border:0;background:none;color:var(--ink)}
+      .navlinks{display:none;position:absolute;top:62px;left:0;right:0;background:var(--paper);padding:18px;border-bottom:1px solid var(--line)}
+      .navlinks.open{display:flex}
+      .wrap{padding:0 20px}
+      .hero,.about,.section-head,.timeline,.projects{grid-template-columns:1fr}
+      .hero{gap:30px}
+
+      .section-head{gap:0}
+      .skills{grid-template-columns:1fr}
+      .gallery{columns:1}
+      section{padding:42px 0}
+      h1{letter-spacing:-2px}
+    }
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+    @media print{.hero{padding:10px 0;display:block}section{padding:20px 0}.project,.skill{break-inside:avoid}body{background:white;color:black}}
+  
+.role-strip{border-left:2px solid var(--accent);padding:10px 15px;margin-top:26px;color:var(--ink)}.role-strip small{color:var(--muted)}.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.inactive{opacity:.55;cursor:default}.project h4{font-size:13px;margin:16px 0 0}.project details p{padding-top:4px}.gallery figure{display:inline-block;width:100%}.photo img{height:auto;object-fit:contain}.draft{font-size:12px} .entry a{color:var(--accent);font-size:14px}
+
+.career-timeline{border-left:2px solid var(--accent);margin:28px 0 0 12px;padding-left:34px;max-width:900px}.career-entry{position:relative;padding:0 0 40px}.career-entry:before{content:'';position:absolute;left:-42px;top:7px;width:13px;height:13px;border:2px solid var(--accent);border-radius:50%;background:var(--bg)}.career-entry h3{font-size:clamp(20px,3vw,26px);color:var(--accent);text-transform:uppercase;margin:0 0 8px;letter-spacing:.3px}.career-entry h4{font-size:20px;margin:0;line-height:1.35}.career-location{color:var(--muted);font-size:15px}.career-date{display:inline-block;background:var(--soft);padding:5px 12px;margin:12px 0 16px;font-weight:600;font-size:14px}.career-intro{color:var(--muted)}.career-projects{padding:0;list-style:none;margin:20px 0}.career-projects li{position:relative;padding-left:19px;margin:0 0 22px;line-height:1.7}.career-projects li:before{content:'›';position:absolute;left:0;font-weight:700;color:var(--accent)}.target{display:block;color:var(--muted);font-size:14px;margin-top:3px}.case-notice{border-left:2px solid var(--accent);padding:9px 14px;color:var(--muted);font-size:14px;max-width:850px}.career-entry details{margin-top:20px}.workflow{margin:16px 0 0}.workflow .diagram{margin:6px 0 12px}.hero h1{font-size:clamp(48px,6.4vw,86px)}@media(max-width:600px){.career-timeline{padding-left:22px;margin-left:7px}.career-entry:before{left:-30px}.career-entry{padding-bottom:30px}}
+
+.hero .eyebrow{font-size:clamp(12px,1.3vw,16px);letter-spacing:1.6px}.hero h1{margin-top:12px}.about .lead{color:var(--ink)}.about p:not(.lead){margin-bottom:19px}.aside{align-self:start}
+
+/* Layout repair: the decorative outline follows the photo, not its caption. */
+.hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.hero>div,.about>div,.section-head>div,.timeline>div{min-width:0}
+
+
+
+
+
+
+.hero h1{overflow-wrap:normal;word-break:normal;font-size:clamp(42px,6.4vw,86px)}
+.about{grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr)}
+.section-head,.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+.skill,.aside,.career-entry,.contact{min-width:0;overflow-wrap:anywhere}
+.contact-links a:hover{background:var(--accent);color:var(--bg)}
+.contact-links a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contact-links a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;position:relative;pointer-events:auto;cursor:pointer;opacity:1;z-index:1}
+.theme{flex-shrink:0}
+@media(max-width:850px){}
+@media(max-width:760px){
+ .nav{padding:12px 18px;gap:10px}
+ .mobile{display:block;border:0;background:none;color:var(--ink)}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:18px;border-bottom:1px solid var(--line)}
+ .navlinks.open{display:flex}
+}
+@media(max-width:600px){
+ .hero,.about,.section-head,.timeline,.projects{grid-template-columns:minmax(0,1fr)}
+
+
+ .hero h1{font-size:clamp(38px,11vw,56px)}
+ .contact{padding:24px 18px}
+ .contact-links{gap:10px}
+ .contact-links a{flex:1 1 125px;padding:10px 12px}
+ .career-timeline{padding-left:22px}
+ .career-date{max-width:100%;white-space:normal}
+}
+
+/* One single border, on the photo itself. No offset decoration. */
+
+
+
+
+.email-options{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;margin:-8px 0 20px;color:var(--muted)}
+.email-options button{background:none;border:0;color:inherit;text-decoration:underline;padding:0;font:inherit;cursor:pointer}
+.email-options a{color:inherit}
+@media(max-width:600px){}
+
+/* One image, no decorative outline or offset. */
+.hero-img{width:100%;min-width:0;max-width:100%;margin:0;padding:0;align-self:center;justify-self:center;position:static;border:0;outline:0;box-shadow:none;background:none;overflow:visible}
+.hero-img::before,.hero-img::after{content:none!important;display:none!important}
+.hero-img > img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 57%;border-radius:48% 48% 10px 10px;border:0!important;outline:0!important;box-shadow:0 12px 32px rgba(55,40,28,.12);margin:0;padding:0;transform:none;position:static}
+.hero-img .caption{margin:16px 0 0;padding:0;position:static;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:600px){.hero-img{max-width:430px}.hero-img > img{height:auto;aspect-ratio:4/5}}
+@media print{header,.draft,.hero-img,.actions,#outside,#contact,footer{display:none}.hero{padding:10px 0;display:block}section{padding:20px 0}.project,.skill{break-inside:avoid}body{background:white;color:black}}
+#email-panel{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:0 0 18px;max-width:100%;background:var(--paper)}
+#email-panel summary{list-style:none;display:inline-block;min-height:44px;padding:10px 0;font-weight:600;cursor:pointer;color:var(--accent)}
+#email-panel summary::-webkit-details-marker{display:none}
+#email-panel .email-options{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#email-panel .email-options a,#email-panel .email-options button{padding:8px 12px;border:1px solid var(--accent);border-radius:5px;text-decoration:none;color:var(--accent);background:none;min-height:44px}
+#email-panel input{display:block;width:100%;max-width:380px;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:10px;border-radius:4px;font:inherit;min-width:0}
+#email-panel .email-help{font-size:13px;margin:6px 0;color:var(--muted)}
+#email-toggle{min-height:44px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="draft">Private portfolio preview · illustrative career scenario · not a verified employment history</div>
+<header>
+<nav aria-label="Main navigation" class="nav">
+<a class="brand" href="#home">P<span style="color:var(--accent)">.</span></a>
+<button aria-expanded="false" class="mobile" id="menu">Menu ☰</button>
+<div class="navlinks" id="links">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#resume">Case studies</a>
+<a href="#education">Education</a>
+<a href="#teaching">Teaching</a>
+<a href="#outside">Outside of work</a>
+<a href="#contact">Contact</a>
+</div>
+<button aria-label="Toggle dark theme" class="theme" id="theme">◐</button>
+</nav>
+</header>
+<main class="wrap" id="home">
+<div class="hero">
+<div><div class="eyebrow">Senior ML / AI Engineer</div><h1>Hi, I’m Polina.</h1><p class="lead">LLM applications, AI agents, RAG and NLP — with a focus on multimodal intelligence, real-time conversational AI and production ML engineering.</p><div class="tags"><span>LLMs</span><span>AI Agents</span><span>RAG</span><span>MCP</span><span>NLP</span><span>Multimodal AI</span><span>Speech AI</span><span>MLOps</span></div><div class="actions"><a class="btn primary" href="#resume">Explore case studies →</a><a class="btn" href="#about">About me</a></div><div class="role-strip"><span class="eyebrow">Latest role in illustrative career scenario</span><br/><strong>Senior ML / AI Engineer · NiCE Cognigy</strong><br/><small>Aug 2023 – Present · Düsseldorf, Germany (scenario)</small></div></div>
+<div class="hero-img">
+<img alt="Portrait in a red sandstone landscape" src="assets/hero-canyon.webp"/>
+<div class="caption">A moment among the sandstone cliffs.</div>
+</div>
+</div>
+<section id="about"><div class="eyebrow">01 / About</div><h2>About me</h2><div class="about"><div><p class="lead">My focus is on applied AI engineering: LLMs, AI agents, RAG and NLP, with particular interest in the architecture of intelligent assistants and reliable conversational systems.</p>
+<p>My portfolio explores agent orchestration, MCP and tool integrations, retrieval and reranking, structured output generation, and the evaluation of model responses. I approach multimodal AI through document and image understanding, and speech systems through streaming recognition, synthesis and dialogue management.</p>
+<p>Alongside generative AI, my technical interests include multilingual text classification, entity extraction, semantic matching, search relevance and ranking. I also explore classical machine learning, computer vision and geospatial prediction, including detection, segmentation, clustering and regression.</p>
+<p>My engineering approach covers the complete ML lifecycle: data preparation, model selection and training, API integration, inference optimization, automated evaluation, regression testing and production monitoring. I pay particular attention to retrieval quality, confidence-based decisions, latency and how a system behaves when a model or external service fails.</p>
+<p>Beyond technical work, I have taught database seminars at university, supported students as a curator and served as a mentor. Photography and exploring landscapes are among my interests outside engineering.</p></div><dl class="aside"><dt>Focus</dt><dd>LLM agents · MCP · RAG · NLP</dd><dt>Systems</dt><dd>Multimodal AI · Voice AI · Search</dd><dt>Engineering</dt><dd>Evaluation · CI/CD · Monitoring</dd><dt>Community</dt><dd>Database seminars · Student mentoring</dd><dt>Target role</dt><dd>Senior ML / AI Engineer</dd></dl></div></section>
+<section id="skills"><div class="eyebrow">02 / Technical toolkit</div><h2>Technical skills</h2><div class="skills"><article class="skill"><h3>Languages &amp; ML</h3><p>Python, SQL, C++, PyTorch, Hugging Face Transformers, scikit-learn, XGBoost, LightGBM, CatBoost</p></article><article class="skill"><h3>Agents &amp; retrieval</h3><p>LangGraph, LangChain, MCP, RAG, E5, Qdrant, FAISS, CrossEncoder, Solr</p></article><article class="skill"><h3>Speech AI</h3><p>Whisper, Silero VAD, Azure Speech, ASR, TTS, WebSocket</p></article><article class="skill"><h3>Vision &amp; multimodal AI</h3><p>Qwen2.5-VL, PaddleOCR, YOLO, ResNet, U-Net, OpenCV</p></article><article class="skill"><h3>Backend &amp; data</h3><p>FastAPI, WebSocket, PostgreSQL, Redis</p></article><article class="skill"><h3>Production engineering</h3><p>Docker, CI/CD, Prometheus, Grafana</p></article></div></section>
+<section id="resume"><div class="eyebrow">03 / Career scenario</div><h2>Illustrative case studies</h2><p class="case-notice">Hypothetical career scenario from the supplied CV. Company affiliations, roles and dates are illustrative, and numerical targets are not measured achievements.</p><div class="career-timeline"><article class="career-entry"><h3>Senior ML / AI Engineer</h3><h4>NiCE Cognigy</h4><div class="career-location">Düsseldorf, Germany</div><span class="career-date">Aug 2023 – Present</span><p class="career-intro">Enterprise conversational AI, intelligent assistants and contact center automation.</p><ul class="career-projects"><li><strong>Agent copilot and enterprise RAG:</strong> Orchestrate CRM tools through MCP and use E5, Qdrant and a CrossEncoder for citation-grounded retrieval. <span class="target"><strong>Targets:</strong> 89% Recall@10, 74% suggestion acceptance, 15% lower AHT.</span></li><li><strong>Multimodal assistant:</strong> Use Qwen2.5-VL, PaddleOCR and RAG to process documents and screenshots. <span class="target"><strong>Targets:</strong> 0.89 field extraction F1 and 32% less manual processing time.</span></li><li><strong>Ticket processing and routing:</strong> Combine transformer classification, slot filling and human review. <span class="target"><strong>Targets:</strong> Macro-F1 from 0.79 to 0.87 and 23% fewer ticket reassignments.</span></li><li><strong>Real-time voice agents:</strong> Stream Whisper ASR, Silero VAD and Azure Speech TTS over WebSockets. <span class="target"><strong>Targets:</strong> WER from 16% to 12% and p95 end-of-turn to first audio under 2 seconds.</span></li></ul><p><strong>Delivery:</strong> Golden datasets, automated regression tests, tool-call validation, hallucination detection, CI/CD and production monitoring.</p><details><summary>Detailed system workflows</summary><div class="workflow"><strong>Agent copilot and enterprise RAG</strong><div class="diagram">CRM tools → agent orchestration → E5 retrieval → Qdrant → CrossEncoder → cited response</div></div><div class="workflow"><strong>Multimodal assistant</strong><div class="diagram">Document / screenshot → OCR and VLM → retrieval → structured fields</div></div><div class="workflow"><strong>Ticket processing and routing</strong><div class="diagram">Ticket → classification → slot filling → confidence-based routing → human review</div></div><div class="workflow"><strong>Real-time voice agents</strong><div class="diagram">Audio → VAD → ASR → dialogue → TTS</div></div></details></article><article class="career-entry"><h3>Machine Learning / NLP Engineer</h3><h4>OLX</h4><div class="career-location">Amsterdam, Netherlands</div><span class="career-date">Jul 2021 – Aug 2023</span><p class="career-intro">Online marketplaces, multilingual NLP, search and Trust &amp; Safety.</p><ul class="career-projects"><li><strong>Listing classification and attributes:</strong> Use XLM-R, NER and CatBoost for listing categorization and attribute extraction. <span class="target"><strong>Targets:</strong> Classification macro-F1 from 0.81 to 0.89 and attribute extraction F1 from 0.76 to 0.85.</span></li><li><strong>Semantic matching and deduplication:</strong> Use Sentence-BERT, FAISS and CrossEncoder reranking. <span class="target"><strong>Targets:</strong> Recall@10 from 74% to 88% and duplicate detection F1 from 0.80 to 0.90.</span></li><li><strong>Fraud detection and content safety:</strong> Combine BERT, LightGBM, behavioral signals and rules. <span class="target"><strong>Targets:</strong> Fraud recall from 72% to 80% at 95% precision.</span></li><li><strong>Search relevance:</strong> Rank listings with Solr, BM25 and LambdaMART. <span class="target"><strong>Targets:</strong> 11% higher NDCG@10 and 2–3% relative lift in search-to-contact conversion.</span></li></ul><details><summary>Detailed system workflows</summary><div class="workflow"><strong>Listing classification and attributes</strong><div class="diagram">Listing text and metadata → classification / NER → attributes</div></div><div class="workflow"><strong>Semantic matching and deduplication</strong><div class="diagram">Listings → embeddings → candidate retrieval → reranking</div></div><div class="workflow"><strong>Fraud detection and content safety</strong><div class="diagram">Text and behavioral features → risk scoring → decision rules</div></div><div class="workflow"><strong>Search relevance</strong><div class="diagram">Query → Solr / BM25 retrieval → LambdaMART ranking</div></div></details></article><article class="career-entry"><h3>Machine Learning Engineer</h3><h4>TomTom</h4><div class="career-location">Amsterdam, Netherlands</div><span class="career-date">Oct 2019 – Jul 2021</span><p class="career-intro">Digital mapping, computer vision and geospatial machine learning.</p><ul class="career-projects"><li><strong>Traffic sign detection:</strong> Use YOLOv3 and ResNet on street imagery. <span class="target"><strong>Targets:</strong> mAP@0.5 from 78% to 87% and 30% less manual annotation work.</span></li><li><strong>Road segmentation:</strong> Extract road surfaces and lane markings with U-Net and OpenCV. <span class="target"><strong>Targets:</strong> mIoU from 0.72 to 0.81 and 28% less image processing time.</span></li><li><strong>Geospatial entity matching:</strong> Use spatial features, DBSCAN and HDBSCAN. <span class="target"><strong>Targets:</strong> Matching F1 from 0.82 to 0.91 and 25% fewer residual map duplicates.</span></li><li><strong>Traffic and ETA prediction:</strong> Train temporally validated XGBoost and LightGBM models on historical GPS data. <span class="target"><strong>Targets:</strong> 8% lower ETA MAE and 9% lower traffic speed RMSE.</span></li></ul><details><summary>Detailed system workflows</summary><div class="workflow"><strong>Traffic sign detection</strong><div class="diagram">Street imagery → detection → classification</div></div><div class="workflow"><strong>Road segmentation</strong><div class="diagram">Road imagery → segmentation → road and lane masks</div></div><div class="workflow"><strong>Geospatial entity matching</strong><div class="diagram">Spatial features → clustering → entity matching</div></div><div class="workflow"><strong>Traffic and ETA prediction</strong><div class="diagram">Historical GPS → temporal features → regression → validation</div></div></details></article></div></section>
+<section id="education"><div class="eyebrow">04 / Education</div><h2>Education</h2><p class="case-notice">Profile entries from the supplied CV; degree details and dates are subject to confirmation.</p><div class="career-timeline"><article class="career-entry"><h3>MSc, Computer Engineering</h3><h4>Moscow Institute of Physics and Technology (MIPT)</h4><span class="career-date">Sep 2020 – Jul 2022</span></article><article class="career-entry"><h3>BSc, Computer Engineering</h3><h4>Moscow Institute of Physics and Technology (MIPT)</h4><span class="career-date">Sep 2016 – Jul 2020</span></article></div></section>
+<section id="teaching"><div class="eyebrow">05 / Teaching &amp; mentoring</div><h2>Teaching &amp; mentoring</h2><div class="career-timeline"><article class="career-entry"><h3>Database Seminar Instructor</h3><h4>MIPT</h4><p>Led database seminars at MIPT.</p></article><article class="career-entry"><h3>Student Mentor</h3><h4>MIPT</h4><p>Mentored students during university studies and supported student life as a curator.</p></article></div></section>
+<section id="outside">
+<div class="section-head">
+<div><div class="eyebrow">06 / Beyond engineering</div><h2>Outside of work.</h2></div>
+<p>Mountains, film photography and small moments from the road. A personal photo journal.</p>
+</div>
+<div class="gallery">
+<figure><button aria-label="View photo: The long way around" class="photo" data-caption="The long way around" data-image="assets/mountain-road.webp"><img alt="The long way around" loading="lazy" src="assets/mountain-road.webp"/></button><figcaption>The long way around</figcaption></figure>
+<figure><button aria-label="View photo: Autumn in the mountains" class="photo" data-caption="Autumn in the mountains" data-image="assets/autumn-mountains.webp"><img alt="Autumn in the mountains" loading="lazy" src="assets/autumn-mountains.webp"/></button><figcaption>Autumn in the mountains</figcaption></figure>
+<figure><button aria-label="View photo: Behind the lens" class="photo" data-caption="Behind the lens" data-image="assets/camera-flowers.webp"><img alt="Behind the lens" loading="lazy" src="assets/camera-flowers.webp"/></button><figcaption>Behind the lens</figcaption></figure>
+<figure><button aria-label="View photo: A quiet moment by the lake" class="photo" data-caption="A quiet moment by the lake" data-image="assets/lake-gazebo.webp"><img alt="A quiet moment by the lake" loading="lazy" src="assets/lake-gazebo.webp"/></button><figcaption>A quiet moment by the lake</figcaption></figure>
+<figure><button aria-label="View photo: Through the forest" class="photo" data-caption="Through the forest" data-image="assets/forest-road.webp"><img alt="Through the forest" loading="lazy" src="assets/forest-road.webp"/></button><figcaption>Through the forest</figcaption></figure>
+<figure><button aria-label="View photo: Water and stone" class="photo" data-caption="Water and stone" data-image="assets/waterfall-color.webp"><img alt="Water and stone" loading="lazy" src="assets/waterfall-color.webp"/></button><figcaption>Water and stone</figcaption></figure>
+<figure><button aria-label="View photo: Sandstone and sunshine" class="photo" data-caption="Sandstone and sunshine" data-image="assets/canyon-blonde.webp"><img alt="Sandstone and sunshine" loading="lazy" src="assets/canyon-blonde.webp"/></button><figcaption>Sandstone and sunshine</figcaption></figure>
+<figure><button aria-label="View photo: A winter landscape" class="photo" data-caption="A winter landscape" data-image="assets/winter-landscape.webp"><img alt="A winter landscape" loading="lazy" src="assets/winter-landscape.webp"/></button><figcaption>A winter landscape</figcaption></figure>
+<figure><button aria-label="View photo: Light inside the cavern" class="photo" data-caption="Light inside the cavern" data-image="assets/cave-light.webp"><img alt="Light inside the cavern" loading="lazy" src="assets/cave-light.webp"/></button><figcaption>Light inside the cavern</figcaption></figure>
+<figure><button aria-label="View photo: On film desert bloom" class="photo" data-caption="On film · desert bloom" data-image="assets/film-flowers.webp"><img alt="On film desert bloom" loading="lazy" src="assets/film-flowers.webp"/></button><figcaption>On film · desert bloom</figcaption></figure>
+<figure><button aria-label="View photo: On film portrait in the wildflowers" class="photo" data-caption="On film · portrait in the wildflowers" data-image="assets/film-portrait-flowers.webp"><img alt="On film portrait in the wildflowers" loading="lazy" src="assets/film-portrait-flowers.webp"/></button><figcaption>On film · portrait in the wildflowers</figcaption></figure>
+<figure><button aria-label="View photo: On film quiet badlands" class="photo" data-caption="On film · quiet badlands" data-image="assets/film-badlands.webp"><img alt="On film quiet badlands" loading="lazy" src="assets/film-badlands.webp"/></button><figcaption>On film · quiet badlands</figcaption></figure>
+<figure><button aria-label="View photo: On film mist over the ridge" class="photo" data-caption="On film · mist over the ridge" data-image="assets/film-forest-mountain.webp"><img alt="On film mist over the ridge" loading="lazy" src="assets/film-forest-mountain.webp"/></button><figcaption>On film · mist over the ridge</figcaption></figure>
+<figure><button aria-label="View photo: On film water in the pines" class="photo" data-caption="On film · water in the pines" data-image="assets/film-waterfall.webp"><img alt="On film water in the pines" loading="lazy" src="assets/film-waterfall.webp"/></button><figcaption>On film · water in the pines</figcaption></figure>
+<figure><button aria-label="View photo: On film still water" class="photo" data-caption="On film · still water" data-image="assets/film-lake.webp"><img alt="On film still water" loading="lazy" src="assets/film-lake.webp"/></button><figcaption>On film · still water</figcaption></figure>
+<figure><button aria-label="View photo: Mountain silhouettes" class="photo" data-caption="Mountain silhouettes" data-image="assets/summit.webp"><img alt="Mountain silhouettes" loading="lazy" src="assets/summit.webp"/></button><figcaption>Mountain silhouettes</figcaption></figure></div>
+</section>
+<section id="contact"><div class="contact"><div class="eyebrow">07 / Connect</div><h2>Contact</h2><p>For professional inquiries, project discussions and collaboration, feel free to get in touch.</p><div class="contact-links"><a class="btn" href="https://www.linkedin.com/in/polina-rubanskaia-999a5140a/">LinkedIn</a><button aria-controls="email-panel" aria-expanded="false" class="btn" id="email-toggle" type="button">Email</button><a class="btn" href="https://t.me/apoip1">Telegram</a><a class="btn" href="https://wa.me/79805518046?s=p">WhatsApp</a></div><details id="email-panel"><summary>Email options</summary><p class="email-help">Open Gmail in your browser, or copy the address into your preferred email app.</p><input aria-label="Email address" id="email-address" readonly="" type="text" value="polinarubanskaa@gmail.com"/><div class="email-options"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=polinarubanskaa%40gmail.com" rel="noopener noreferrer" target="_blank">Open Gmail</a><a href="mailto:polinarubanskaa@gmail.com">Open email app</a><button id="copy-email" type="button">Copy email</button><span aria-live="polite" id="email-feedback" role="status"></span></div></details><a href="#home">Back to top ↑</a></div></section>
+</main>
+<footer>
+<div class="wrap">© 2026 Polina · Built with HTML, CSS and JavaScript</div>
+</footer>
+<dialog id="viewer">
+<button aria-label="Close photo" class="close">×</button>
+<img alt="" id="large"/>
+<p class="caption" id="photocap"></p>
+</dialog>
+<script>
+    const menu=document.getElementById('menu'),links=document.getElementById('links');
+    menu.onclick=()=>{const v=links.classList.toggle('open');menu.setAttribute('aria-expanded',v)};
+    links.querySelectorAll('a').forEach(a=>a.onclick=()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')});
+    document.getElementById('theme').onclick=()=>document.body.classList.toggle('dark');
+    const viewer=document.getElementById('viewer'),large=document.getElementById('large');
+    document.querySelectorAll('.photo').forEach(b=>b.onclick=()=>{large.src=b.dataset.image;large.alt=b.dataset.caption;document.getElementById('photocap').textContent=b.dataset.caption;viewer.showModal()});
+    viewer.querySelector('.close').onclick=()=>viewer.close();
+    viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+    const emailPanel=document.getElementById('email-panel'), emailToggle=document.getElementById('email-toggle');
+    emailToggle.addEventListener('click',()=>{emailPanel.open=true;emailPanel.querySelector('summary').focus();});
+    emailPanel.addEventListener('toggle',()=>emailToggle.setAttribute('aria-expanded',String(emailPanel.open)));
+    document.getElementById('copy-email').addEventListener('click',async()=>{
+      const field=document.getElementById('email-address'),feedback=document.getElementById('email-feedback');
+      try{await navigator.clipboard.writeText(field.value);feedback.textContent='Copied!';}
+      catch(e){field.focus();field.select();try{if(document.execCommand('copy')){feedback.textContent='Copied!';return;}}catch(e){}feedback.textContent='Address selected. Press Ctrl+C (or Cmd+C) to copy.';}
+    });
+    </script>
+</body>
+</html>
